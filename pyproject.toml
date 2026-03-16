@@ -1,0 +1,25 @@
+[project]
+name = "neon-puzzle"
+version = "0.1.0"
+description = "Solver for the Neon Health hiring challenge"
+authors = [
+    {name = "Felipe Strefling",email = "felipe.strefling@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "websockets (>=16.0,<17.0)",
+    "httpx (>=0.28.1,<0.29.0)",
+    "fire (>=0.7.1,<0.8.0)",
+    "structlog (>=25.5.0,<26.0.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)",
+    "anthropic (>=0.52.0,<1.0.0)"
+]
+
+
+[project.scripts]
+neon = "neon_puzzle.cli:main"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
